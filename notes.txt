@@ -5,3 +5,9 @@ Azure DevOps Practice
 Learning git commands
 
 23rd June 2026
+
+Fortran Topics
+
+- Variables
+- Arrays
+- Loops
